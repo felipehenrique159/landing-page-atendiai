@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 99%;
+    --foreground: 215 28% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 10%;
+
+    --primary: 187 100% 50%;
+    --primary-foreground: 215 28% 10%;
+
+    --secondary: 262 100% 46%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 40%;
+
+    --accent: 262 100% 46%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 92%;
+    --input: 210 20% 92%;
+    --ring: 187 100% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card/60 backdrop-blur-xl border border-border/50 shadow-lg;
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 40px -10px hsl(187 100% 50% / 0.4);
+  }
+
+  .glow-gradient {
+    box-shadow: 0 0 60px -15px hsl(187 100% 50% / 0.3), 0 0 60px -15px hsl(262 100% 46% / 0.2);
+  }
+
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(187 100% 50%), hsl(262 100% 46%));
+  }
+
+  .gradient-border {
+    background: linear-gradient(135deg, hsl(187 100% 50%), hsl(262 100% 46%));
+    padding: 2px;
+  }
+
+  .btn-primary-glow {
+    @apply bg-primary text-primary-foreground font-semibold rounded-xl px-8 py-4 transition-all duration-300;
+    box-shadow: 0 4px 20px -4px hsl(187 100% 50% / 0.5);
+  }
+
+  .btn-primary-glow:hover {
+    box-shadow: 0 8px 30px -4px hsl(187 100% 50% / 0.6);
+    transform: translateY(-2px);
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28 px-4;
+  }
+}
