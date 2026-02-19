@@ -38,7 +38,7 @@ const VideoSection = () => (
           </div>
         </div>
         <div className="text-center mt-8">
-          <a href="#orcamento" className="btn-primary-glow text-base">
+          <a href="#orcamento" className="btn-primary-glow text-sm md:text-base whitespace-nowrap">
             Quero Automatizar Meu Negócio
           </a>
         </div>

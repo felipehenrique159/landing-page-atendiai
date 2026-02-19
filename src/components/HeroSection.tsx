@@ -23,7 +23,7 @@ const HeroSection = () => {
               Aumente suas vendas e agendamentos enquanto você dorme. A inteligência artificial que entende seu cliente e fecha negócios para Clínicas, Petshops e Salões.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <a href="#orcamento" className="btn-primary-glow text-base">
+              <a href="#orcamento" className="btn-primary-glow text-sm md:text-base whitespace-nowrap">
                 Quero Automatizar Meu Negócio
               </a>
             </div>
